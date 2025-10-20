@@ -39,19 +39,19 @@
         <div class="w-full px-4 sm:w-1/2 lg:w-2/12">
           <div class="mb-10 w-full">
             <h4 class="mb-9 text-lg font-semibold text-dark dark:text-white">
-              Resources
+              Тусламж
             </h4>
             <ul class="space-y-3">
               <li>
                 <a href="javascript:void(0)"
                   class="inline-block text-base leading-loose text-body-color hover:text-primary dark:text-dark-6">
-                  SaaS Development
+                  Мэдээллийн ажилтантай холбоо барих
                 </a>
               </li>
               <li>
                 <a href="javascript:void(0)"
                   class="inline-block text-base leading-loose text-body-color hover:text-primary dark:text-dark-6">
-                  Our Products
+                  Онлайн туслах
                 </a>
               </li>
               <li>
@@ -72,19 +72,19 @@
         <div class="w-full px-4 sm:w-1/2 lg:w-2/12">
           <div class="mb-10 w-full">
             <h4 class="mb-9 text-lg font-semibold text-dark dark:text-white">
-              Company
+              Бидний тухай
             </h4>
             <ul class="space-y-3">
               <li>
                 <a href="javascript:void(0)"
                   class="inline-block text-base leading-loose text-body-color hover:text-primary dark:text-dark-6">
-                  About TailGrids
+                  Нээлттэй ажлын байр
                 </a>
               </li>
               <li>
                 <a href="javascript:void(0)"
                   class="inline-block text-base leading-loose text-body-color hover:text-primary dark:text-dark-6">
-                  Contact & Support
+                  Холбоо барих
                 </a>
               </li>
               <li>
