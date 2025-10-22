@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->foreignId('user_id')->constrained('users')->cascadeOnDelete();
             $table->foreignId('cart_id')->constrained('carts');
-            $table->decimal('subtotal');
+            $table->decimal('subtotal',10,2);
             $table->string('status')->default('pending');
             $table->timestamps();
         });
